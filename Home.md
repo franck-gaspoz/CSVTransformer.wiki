@@ -2,7 +2,7 @@
 
 ## Use CSVTransformer to change the separator used in a text Separated Values file
 
-This program is Free and Open Source
+This program is Free and Open Source. Developed with .NET Framework 4.6.2, C# and VS 2015
 
 ### command line usage: 
 type CSVTransformer.exe to get help:
