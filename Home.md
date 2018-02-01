@@ -24,3 +24,6 @@ opts :
 
 ### how to get it ?
 
+* Clone the GIT repository to your computer
+* copy /bin/debug/CSVTransformer.exe and /bin/debug/CSVTransformer.exe.config to your binaries dos folder or anywhere you want, and use the command line tool from shell console
+* or open CSVTransformer.csproj in Visual Studio (2015 and above) and edit/compile it
