@@ -13,7 +13,7 @@ CSV Transformer 1.0.0.0
 - command line syntax: inputFile inputFileFormat outputFile outputFileFormat [opts]
 inputFileFormat,outputFileFormat: csv | semicolon | tab | space
 - opts :
--- -q : supress all outputs except errors
+  -q : supress all outputs except errors
 
 ### example:
 
