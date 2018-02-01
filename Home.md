@@ -1,6 +1,6 @@
 # Welcome to the CSVTransformer wiki!
 
-## Use CSVTransformer to change the separator of a text Separated Values file :
+## Use CSVTransformer to change the separator used in a text Separated Values file :
 ## This program is Free and Open Source
 
 ### command line usage: 
@@ -14,3 +14,6 @@ inputFileFormat,outputFileFormat: csv | semicolon | tab | space
 opts:
 -q : supress all outputs except errors
 
+### example:
+
+`CSVTransformer input.csv comma output.txt tab -q`
