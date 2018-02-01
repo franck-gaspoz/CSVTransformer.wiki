@@ -18,3 +18,6 @@ opts:
 ### example:
 
 `CSVTransformer input.csv comma output.txt tab -q`
+
+### how to get it ?
+
