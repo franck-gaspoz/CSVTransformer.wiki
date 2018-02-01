@@ -1,7 +1,8 @@
 # Welcome to the CSVTransformer wiki!
 
-## Use CSVTransformer to change the separator used in a text Separated Values file :
-## This program is Free and Open Source
+## Use CSVTransformer to change the separator used in a text Separated Values file
+
+This program is Free and Open Source
 
 ### command line usage: 
 type CSVTransformer.exe to get help:
