@@ -8,7 +8,7 @@ This program is Free and Open Source. Developed with .NET Framework 4.6.2, C# an
 type CSVTransformer.exe to get help:
 
 CSV Transformer 1.0.0.0
-(c) 2018 Franck Gaspoz http://franckgaspoz.fr
+(c) 2/2018 Franck Gaspoz http://franckgaspoz.fr
 
 command line syntax: inputFile inputFileFormat outputFile outputFileFormat [opts]
 
